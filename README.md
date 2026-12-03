@@ -1,6 +1,6 @@
 # Automatizacion QA - Saucedemo
 
-Proyecto de automatizacion de pruebas realizado con python para el curso de Talento Tech.
+Proyecto de automatizacion de pruebas realizado con python para el proyecto final Automation QA
 
 ## Tecnologias usadas
 - Python

@@ -33,4 +33,10 @@ Instalar las dependecias:
 ## Casos de prueba
 - Login exitoso
 - Agregar producto al carrito
+- Obtener precio del producto
 - Verificar producto al carrito
+- Obtener un contador del carrito
+- Obtener usuario via api
+- Crear un usuario via api
+- Eliminar un usuario via api
+  
